@@ -3,7 +3,17 @@
 int main(void)
 {
     int n;
-    scanf("%d", &n);
-    /* TODO */
+    if (scanf("%d", &n) != 1) {
+        return 1;
+    }
+    if (n < 0) {
+        printf("NG\n");
+    }else {
+        long long sum = 0;
+        for (int i = 1; i <= n; i += 2) {
+            sum += i;
+        }
+        printf("%lld\n", sum);
+    }
     return 0;
 }
